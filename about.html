@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - Street Art & Digital Cultural Archive</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #1e6ef6; /* blue background */
+      color: white;
+    }
+    header {
+      background: rgba(0,0,0,0.25);
+      padding: 20px;
+      text-align: center;
+    }
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+    }
+    h1, h2 {
+      color: #ffb703;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.25);
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Street Art & Digital Cultural Archive</h1>
+    <nav>
+      <a href="index.html" style="color:white; margin:0 10px;">Home</a>
+      <a href="about.html" style="color:white; margin:0 10px;">About</a>
+      <a href="contact.html" style="color:white; margin:0 10px;">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>About This Project</h2>
+    <div id="about-content">
+      <!-- jQuery will insert text here -->
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Street Art Archive. All rights reserved.
+  </footer>
+
+  <script>
+    $(document).ready(function(){
+      // Simulated JSON data (you could fetch from a server instead)
+      const aboutData = {
+        intro: "The Street Art & Digital Cultural Archive is dedicated to documenting, preserving, and sharing urban creativity worldwide.",
+        mission: "Our mission is to provide open access to murals, graffiti, stencils, oral histories, and community stories.",
+        community: "This archive is community-powered. Artists, researchers, and the public can contribute, tag, and map works for global visibility."
+      };
+
+      // Insert into page
+      $("#about-content").append("<p>" + aboutData.intro + "</p>");
+      $("#about-content").append("<p><strong>Mission:</strong> " + aboutData.mission + "</p>");
+      $("#about-content").append("<p><strong>Community:</strong> " + aboutData.community + "</p>");
+    });
+  </script>
+</body>
+</html>
